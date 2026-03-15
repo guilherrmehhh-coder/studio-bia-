@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="#fff5f7"/>
+  <defs>
+    <linearGradient id="roseGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f4c2c2;stop-opacity:1"/>
+      <stop offset="50%" style="stop-color:#d4a5a5;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#c89595;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  <path d="M80 60 L80 196 L140 196 C165 196 180 181 180 160 C180 145 172 135 160 130 C170 125 175 115 175 100 C175 80 162 60 135 60 Z M110 85 L130 85 C145 85 150 92 150 100 C150 108 145 115 130 115 L110 115 Z M110 135 L135 135 C152 135 157 143 157 155 C157 167 152 175 135 175 L110 175 Z" fill="url(#roseGold)"/>
+  <circle cx="190" cy="70" r="4" fill="#ffb6c1" opacity="0.8"/>
+  <circle cx="200" cy="85" r="3" fill="#ffc9d6" opacity="0.6"/>
+  <circle cx="185" cy="90" r="2.5" fill="#ffe0e8" opacity="0.7"/>
+</svg>
